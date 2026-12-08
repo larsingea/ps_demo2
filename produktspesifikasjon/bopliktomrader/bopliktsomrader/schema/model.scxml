@@ -42,14 +42,25 @@
    <sc:classes>
     <sc:Class>
      <sc:name>Identifikasjon</sc:name>
-     <sc:id>C3</sc:id>
+     <sc:id>C2</sc:id>
      <sc:stereotypes>
       <sc:Stereotype>datatype</sc:Stereotype>
      </sc:stereotypes>
+     <sc:descriptors>
+      <sc:documentation>
+       <sc:descriptorValues>
+        <sc:DescriptorValue>Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.
+
+Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.
+
+Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.</sc:DescriptorValue>
+       </sc:descriptorValues>
+      </sc:documentation>
+     </sc:descriptors>
      <sc:properties>
       <sc:Property>
        <sc:name>lokalId</sc:name>
-       <sc:id>C3_1</sc:id>
+       <sc:id>C2_1</sc:id>
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
@@ -73,7 +84,7 @@ Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifika
       </sc:Property>
       <sc:Property>
        <sc:name>navnerom</sc:name>
-       <sc:id>C3_2</sc:id>
+       <sc:id>C2_2</sc:id>
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
@@ -99,7 +110,7 @@ Merknad : Verdien for navnerom vil eies av den dataprodusent som har ansvar for 
       </sc:Property>
       <sc:Property>
        <sc:name>versjonId</sc:name>
-       <sc:id>C3_3</sc:id>
+       <sc:id>C2_3</sc:id>
        <sc:descriptors>
         <sc:documentation>
          <sc:descriptorValues>
@@ -123,7 +134,7 @@ Merknad : Verdien for navnerom vil eies av den dataprodusent som har ansvar for 
     </sc:Class>
     <sc:Class>
      <sc:name>Kommunenummer</sc:name>
-     <sc:id>C4</sc:id>
+     <sc:id>C3</sc:id>
      <sc:stereotypes>
       <sc:Stereotype>codelist</sc:Stereotype>
      </sc:stereotypes>
@@ -152,7 +163,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
     </sc:Class>
     <sc:Class>
      <sc:name>Målemetode</sc:name>
-     <sc:id>C5</sc:id>
+     <sc:id>C4</sc:id>
      <sc:stereotypes>
       <sc:Stereotype>codelist</sc:Stereotype>
      </sc:stereotypes>
@@ -181,7 +192,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
    </sc:classes>
    <sc:packages>
     <sc:Package>
-     <sc:name>Bopliktområder_20260101</sc:name>
+     <sc:name>Bopliktområder_multipolygon_20260101</sc:name>
      <sc:id>P2</sc:id>
      <sc:classes>
       <sc:Class>
@@ -280,7 +291,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
          <sc:sequenceNumber>6</sc:sequenceNumber>
-         <sc:typeId>C4</sc:typeId>
+         <sc:typeId>C3</sc:typeId>
          <sc:typeName>Kommunenummer</sc:typeName>
         </sc:Property>
         <sc:Property>
@@ -331,7 +342,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
          <sc:sequenceNumber>9</sc:sequenceNumber>
-         <sc:typeId>C5</sc:typeId>
+         <sc:typeId>C4</sc:typeId>
          <sc:typeName>Målemetode</sc:typeName>
         </sc:Property>
         <sc:Property>
@@ -424,7 +435,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
          <sc:sequenceNumber>15</sc:sequenceNumber>
-         <sc:typeId>C3</sc:typeId>
+         <sc:typeId>C2</sc:typeId>
          <sc:typeName>Identifikasjon</sc:typeName>
         </sc:Property>
         <sc:Property>
@@ -452,55 +463,6 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
          <sc:sequenceNumber>16</sc:sequenceNumber>
          <sc:typeName>Date</sc:typeName>
         </sc:Property>
-        <sc:Property>
-         <sc:name>avgrensesAvBopliktområdegrense</sc:name>
-         <sc:id>Sas1</sc:id>
-         <sc:cardinality>0..*</sc:cardinality>
-         <sc:isNavigable>true</sc:isNavigable>
-         <sc:sequenceNumber>17</sc:sequenceNumber>
-         <sc:typeId>C2</sc:typeId>
-         <sc:typeName>Bopliktområdegrense</sc:typeName>
-         <sc:isAttribute>false</sc:isAttribute>
-         <sc:associationId>as1</sc:associationId>
-        </sc:Property>
-       </sc:properties>
-      </sc:Class>
-      <sc:Class>
-       <sc:name>Bopliktområdegrense</sc:name>
-       <sc:id>C2</sc:id>
-       <sc:stereotypes>
-        <sc:Stereotype>featuretype</sc:Stereotype>
-       </sc:stereotypes>
-       <sc:descriptors>
-        <sc:documentation>
-         <sc:descriptorValues>
-          <sc:DescriptorValue>Avgrensning av Bopliktområde.</sc:DescriptorValue>
-         </sc:descriptorValues>
-        </sc:documentation>
-       </sc:descriptors>
-       <sc:properties>
-        <sc:Property>
-         <sc:name>grense</sc:name>
-         <sc:id>C2_1</sc:id>
-         <sc:descriptors>
-          <sc:documentation>
-           <sc:descriptorValues>
-            <sc:DescriptorValue>Geometri for avgrensingslinjer</sc:DescriptorValue>
-           </sc:descriptorValues>
-          </sc:documentation>
-         </sc:descriptors>
-         <sc:taggedValues>
-          <sc:TaggedValue>
-           <sc:name>SOSI_navn</sc:name>
-           <sc:values>
-            <sc:Value>GRENSE</sc:Value>
-           </sc:values>
-          </sc:TaggedValue>
-         </sc:taggedValues>
-         <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>1</sc:sequenceNumber>
-         <sc:typeName>GM_Curve</sc:typeName>
-        </sc:Property>
        </sc:properties>
       </sc:Class>
      </sc:classes>
@@ -508,24 +470,4 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
    </sc:packages>
   </sc:Package>
  </sc:packages>
- <sc:associations>
-  <sc:Association>
-   <sc:name>Bopliktområde_Bopliktområdegrense</sc:name>
-   <sc:id>as1</sc:id>
-   <sc:end1 ref="Sas1" />
-   <sc:end2>
-    <sc:Property>
-     <sc:id>Tas1</sc:id>
-     <sc:cardinality>0..*</sc:cardinality>
-     <sc:isNavigable>false</sc:isNavigable>
-     <sc:sequenceNumber>1</sc:sequenceNumber>
-     <sc:typeId>C1</sc:typeId>
-     <sc:typeName>Bopliktområde</sc:typeName>
-     <sc:isAttribute>false</sc:isAttribute>
-     <sc:inClassId>C2</sc:inClassId>
-     <sc:associationId>as1</sc:associationId>
-    </sc:Property>
-   </sc:end2>
-  </sc:Association>
- </sc:associations>
 </sc:Model>

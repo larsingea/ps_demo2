@@ -138,7 +138,8 @@
               "SOSI_navn": "VERSJONID"
             }
           }
-        ]
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
       },
       {
         "name": "oppdateringsdato",
@@ -153,35 +154,8 @@
     "abstract": false,
     "relationships": {
       "inheritance": [],
-      "associations": [
-        {
-          "target": "Bopliktområdegrense",
-          "role": "avgrensesAvBopliktområdegrense",
-          "cardinality": "0..*"
-        }
-      ]
-    },
-    "package": "Bopliktområder_20260101"
-  },
-  {
-    "name": "Bopliktområdegrense",
-    "description": "Avgrensning av Bopliktområde.",
-    "attributes": [
-      {
-        "name": "grense",
-        "type": "GM_Curve",
-        "description": "Geometri for avgrensingslinjer",
-        "cardinality": "1",
-        "taggedValues": {
-          "SOSI_navn": "GRENSE"
-        }
-      }
-    ],
-    "abstract": false,
-    "relationships": {
-      "inheritance": [],
       "associations": []
     },
-    "package": "Bopliktområder_20260101"
+    "package": "Bopliktområder_multipolygon_20260101"
   }
 ]

@@ -49,17 +49,11 @@ package "Objekttyper" {
     + oppdateringsdato [1] : Date
   }
 
-  class "Bopliktområdegrense" as Bopliktomr_degrense <<featureType>> {
-    + grense [1] : GM_Curve
-  }
-
   class Identifikasjon <<dataType>> {
     + lokalId [1] : CharacterString
     + navnerom [1] : CharacterString
     + versjonId [0..1] : CharacterString
   }
 }
-
-  Bopliktomr_de --> Bopliktomr_degrense : avgrensesAvBopliktområdegrense [0..*]
 
 @enduml

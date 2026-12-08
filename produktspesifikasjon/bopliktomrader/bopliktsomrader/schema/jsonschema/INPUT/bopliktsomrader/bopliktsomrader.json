@@ -78,14 +78,6 @@
           "description": "tidspunkt for siste endring på objektet\n\nMerknad:\nOppdateringsdato kan være forskjellig fra datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).",
           "type": "string",
           "format": "date"
-        },
-        "avgrensesAvBopliktområdegrense": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "uri"
-          },
-          "uniqueItems": true
         }
       },
       "required": [
@@ -105,25 +97,8 @@
         "oppdateringsdato"
       ]
     },
-    "Bopliktområdegrense": {
-      "description": "Avgrensning av Bopliktområde.",
-      "type": "object",
-      "properties": {
-        "geometry": {
-          "$ref": "https://geojson.org/schema/LineString.json"
-        },
-        "@type": {
-          "type": "string"
-        },
-        "id": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "@type"
-      ]
-    },
     "Identifikasjon": {
+      "description": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
       "type": "object",
       "properties": {
         "lokalId": {

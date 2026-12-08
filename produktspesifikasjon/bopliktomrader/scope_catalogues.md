@@ -2,7 +2,7 @@
 
 
 
-<a href="bopliktsomrader/bopliktsomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_feature_catalogue.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
 
 
 
