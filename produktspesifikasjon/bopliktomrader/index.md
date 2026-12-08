@@ -43,13 +43,26 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
   - **Til**: 2025-12-11
 
 ## Om spesifikasjonen
+Denne produktspesifikasjonen beskriver datasettet og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
+## Historikk
+
+Første versjon.
+
+## Endringslogg
+
+| Versjon | Dato | Endring |
+|---------|------|---------|
+| 1 | 08.12.2027 | - |
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 2025-12-11<br>
 > **Endret dato:** 2025-12-11<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
+
+## Termer og definisjoner
+Ikke skrevet
 
 ## Om produktet Områder med nedsatt konsesjon
 
@@ -96,18 +109,27 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 **Nivåbeskrivelse**: Datamodell (SOSI UML (XMI))
 
 ## Datainnhold og struktur
-
+Datasettet kan leveres med flategeometrier eller med multiflater i henhold til beskrevne omfang under. I tillegg kan det være mindre avvik i datamodellen for GeoJSON som leveres fra OGC API Features. Det er derfor beskrevet et eget omfang med datamodell for OGC API-et.
 
 
 ### Datamodell - Bopliktsområder
 
 
 
-<a href="bopliktsomrader/bopliktsomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_feature_catalogue.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
 
 
 
 ➡️ [Se full datamodell for omfang "Bopliktsområder" (diagram per pakke og objektkatalog)](bopliktsomrader/objektkatalog.html)
+
+## Koordinatsystem
+
+Data blir etablert i lokale UTM soner og lagret sentralt i 
+EUREF89 / UTM sone 33 (EPSG:25833) / ETRS89-NOR [EUREF89] / UTM zone 33N (EPSG:11023)  
+OGC API-et oppgir hvilke koordinatsystemer dataene kan leveres i.  
+
+Datasettet er i 2 dimensjoner og har ingen høydereferanse
+
 
 ## Datakvalitet
 
@@ -117,9 +139,17 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 - **Beskrivende resultat**: Dataene er ikke vurdert iht produktspesifikasjonen
 
+## Datafangst og produksjon
+Ikke skrevet
+
+
 ## Vedlikehold
 
 **Vedlikeholdsfrekvens**: Etter behov
+
+## Presentasjon
+Ikke skrevet
+
 
 ## Leveranse
 

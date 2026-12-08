@@ -2,7 +2,21 @@
 
 **Kilde:** [SOSI UML XMI-fil](https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%c3%a5der_20260101.xml)
 
-<a href="bopliktsomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader_feature_catalogue.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
+#### Hoveddiagram Bopliktområder_20260101
+
+<a href="bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder - Hoveddiagram Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
+
+#### Kodelister
+
+<a href="bopliktsomrader_diagram_Kodelister.svg" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Kodelister.svg" alt="Datamodell Bopliktsområder - Kodelister" style="max-width: 100%; height: auto;" /></a>
+
+#### Realiseringer fra SOSI-del 1
+
+<a href="bopliktsomrader_diagram_Realiseringer_fra_SOSI-del_1.svg" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Realiseringer_fra_SOSI-del_1.svg" alt="Datamodell Bopliktsområder - Realiseringer fra SOSI-del 1" style="max-width: 100%; height: auto;" /></a>
+
+#### Pakkerealisering Bopliktområder_20260101
+
+<a href="bopliktsomrader_diagram_Pakkerealisering_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Pakkerealisering_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder - Pakkerealisering Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
 
 #### Bopliktområde
 
@@ -132,36 +146,6 @@ Egenskaper
       <td>oppdateringsdato</td>
       <td>tidspunkt for siste endring på objektet<br /><br />Merknad:<br />Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).</td>
       <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Assosiasjoner**
-Bopliktområdegrense – rolle: avgrensesAvBopliktområdegrense – kardinalitet: 0..*
-
-#### Bopliktområdegrense
-
-Avgrensning av Bopliktområde.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>grense</td>
-      <td>Geometri for avgrensingslinjer</td>
-      <td>GM_<wbr />Curve</td>
       <td>1</td>
     </tr>
   </tbody>

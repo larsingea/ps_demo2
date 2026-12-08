@@ -86,11 +86,6 @@ schema:
   customProperties:
   - property: sosiObjektType
     value: Bopliktområde
-  - property: associations
-    value:
-    - role: avgrensesAvBopliktområdegrense
-      target: Bopliktområdegrense
-      cardinality: 0..*
   properties:
   - name: bopliktomrade
     logicalType: object
@@ -214,19 +209,3 @@ schema:
       kan bufres en kortere eller lengre periode før disse legges inn i datasystemet
       (databasen).'
     required: true
-- name: Bopliktområdegrense
-  physicalName: bopliktomr_degrense
-  logicalType: object
-  physicalType: table
-  description: Avgrensning av Bopliktområde.
-  customProperties:
-  - property: sosiObjektType
-    value: Bopliktområdegrense
-  properties:
-  - name: grense
-    logicalType: object
-    physicalType: geometry(LineString)
-    required: true
-    customProperties:
-    - property: geometryType
-      value: LineString
