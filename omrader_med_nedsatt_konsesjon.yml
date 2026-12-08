@@ -1,7 +1,7 @@
 metadataId: 49415185-d99f-4546-b976-18cfbf167827
 output_directory: produktspesifikasjon
 product_slug: omrader_med_nedsatt_konsesjon
-updated: '2026-11-17'
+updated: '2026-12-08'
 outputs: geopackage,xsd,jsonschema,odcs
 scopes:
 - name: Bopliktomrader
