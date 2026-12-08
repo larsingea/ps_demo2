@@ -162,7 +162,8 @@
               "SOSI_navn": "VERSJONID"
             }
           }
-        ]
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
       },
       {
         "name": "oppdateringsdato",
