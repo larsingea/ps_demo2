@@ -43,7 +43,7 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
   - **Til**: 2025-12-11
 
 ## Om spesifikasjonen
-
+Her er det skrevet noe!
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 2025-12-11<br>
@@ -51,8 +51,18 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
-## Om produktet Områder med nedsatt konsesjon
+## Termer og definisjoner
+**Begrep** — kort forklaring
 
+## Forkortelser
+
+| Forkortelse | Betyr |
+|-------------|-------|
+| SOSI | Samordnet Opplegg for Stedfestet Informasjon |
+| GML | Geography Markup Language |
+
+## Om produktet Områder med nedsatt konsesjon
+Her er det skrevet noe!
 
 > **Romlig representasjonstype:** Vektor<br>
 > **Unik identifikator:** <https://data.geonorge.no/sosi/plan/bopliktomrader><br>
@@ -78,7 +88,7 @@ Områder med nedsatt konsesjon er hjemlet i konsesjonsloven (https://lovdata.no/
 Formålet med datasettet er å ha en nasjonal oversikt og tilgang til områder med nedsatt konsesjonsgrense.
 
 ### Bruksområde
-
+Her er det skrevet noe!
 Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom som avgjør om denne kan omsettes konsesjonsfritt ved oppfyllelse av vilkår og innsendelse av egenerklæringsskjema, eller om det må søkes konsesjon. Datasettet kan brukes i innsynsløsninger for å informere om status for en eiendom, ved saksbehandling hos kommuner og Kartverket og ved automatiserte skjemaer for egenerklæring / konsesjonssøknad.
 
 ## Omfang
@@ -102,14 +112,14 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 **Nivåbeskrivelse**: Datamodell for filleveranser
 
 ## Datainnhold og struktur
-
+Hentes ikke fra Geonorge
 
 
 ### Datamodell - Bopliktomrader
 
 
 
-<a href="bopliktomrader/bopliktomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrader/bopliktomrader_feature_catalogue.png" alt="Datamodell Bopliktomrader" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktomrader/bopliktomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrader/bopliktomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktomrader" style="max-width: 100%; height: auto;" /></a>
 
 
 
@@ -119,7 +129,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 
 
-<a href="bopliktomrader-multipolygon/bopliktomrader-multipolygon_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrader-multipolygon/bopliktomrader-multipolygon_feature_catalogue.png" alt="Datamodell Bopliktområder_multipolygon" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktomrader-multipolygon/bopliktomrader-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrader-multipolygon/bopliktomrader-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktområder_multipolygon" style="max-width: 100%; height: auto;" /></a>
 
 
 
@@ -133,9 +143,17 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 - **Beskrivende resultat**: Dataene er ikke vurdert iht produktspesifikasjonen
 
+## Datafangst og produksjon
+Hentes ikke fra Geonorge
+
+
 ## Vedlikehold
 
 **Vedlikeholdsfrekvens**: Etter behov
+
+## Presentasjon
+Hentes ikke fra Geonorge
+
 
 ## Leveranse
 
