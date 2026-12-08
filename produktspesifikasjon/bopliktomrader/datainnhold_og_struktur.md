@@ -1,0 +1,1 @@
+Datasettet kan leveres med flategeometrier eller med multiflater i henhold til beskrevne omfang under. I tillegg kan det være mindre avvik i datamodellen for GeoJSON som leveres fra OGC API Features. Det er derfor beskrevet et eget omfang med datamodell for OGC API-et.
