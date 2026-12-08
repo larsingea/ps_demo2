@@ -1,0 +1,1 @@
+Hentes ikke fra Geonorge 
