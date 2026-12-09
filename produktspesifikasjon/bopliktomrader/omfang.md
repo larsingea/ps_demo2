@@ -1,0 +1,1 @@
+Produktspesifikasjonen beskriver "sett inn nytt datasettnavn" og er et homogent produkt. På grunn av ulike tekniske årsaker beskrives imidlertid 3 ulike datamodeller som egne omfang under kapitelet "Datainnhold og struktur"
