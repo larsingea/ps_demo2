@@ -44,6 +44,9 @@ jobs:
       matrix: ${{ fromJson(needs.discover.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Full historikk: «Opprettet dato» er datoen config-fila først ble committet.
+          fetch-depth: 0
       - name: Load produktspesifikasjon config
         id: config
         env:
@@ -351,6 +354,27 @@ jobs:
                   gh_out.write("scopes=" + json.dumps(scopes) + "\n")
           PY
 
+      # Spesifikasjonens egne datoer under «Om spesifikasjonen» (ikke datasettets fra
+      # Geonorge):
+      # - Opprettet: første commit av config-fila (også gjennom omdøpinger).
+      # - Endret: siste commit som endret spesifikasjonens kilder — config-fila,
+      #   kapitteltekster/overstyringer i spesifikasjonsmappa og opplastede inputs.
+      #   Commits fra denne workflowen (github-actions[bot]) og merge-commits teller
+      #   ikke; de inneholder bare generert innhold. Faller tilbake på `updated`.
+      - name: Find specification dates
+        id: dates
+        env:
+          CONFIG_PATH: ${{ matrix.config_path }}
+          SPEC_DIR: ${{ steps.config.outputs.output-directory }}/${{ steps.config.outputs.product-slug-normalized }}
+          INPUTS_DIR: inputs/${{ steps.config.outputs.product-slug-normalized }}
+          UPDATED: ${{ steps.config.outputs.updated }}
+        run: |
+          created=$(git log --follow --diff-filter=A --format=%as -- "$CONFIG_PATH" | tail -n 1)
+          revised=$(git log --no-merges --format='%cs %cn' -- "$CONFIG_PATH" "$SPEC_DIR" "$INPUTS_DIR" \
+            | grep -v ' github-actions\[bot\]$' | head -n 1 | cut -d' ' -f1 || true)
+          echo "created=$created" >> "$GITHUB_OUTPUT"
+          echo "updated=${revised:-$UPDATED}" >> "$GITHUB_OUTPUT"
+
       - id: prepare
         uses: arkitektum/ps.editor.actions@main
         with:
@@ -368,7 +392,8 @@ jobs:
           output-directory: ${{ steps.config.outputs.output-directory }}
           product-slug: ${{ steps.config.outputs.product-slug }}
           scopes: ${{ steps.config.outputs.scopes }}
-          updated: ${{ steps.config.outputs.updated }}
+          updated: ${{ steps.dates.outputs.updated }}
+          created: ${{ steps.dates.outputs.created }}
           xmi-model: ${{ steps.config.outputs.xmi-model }}
           # Skriv også en tom GeoPackage av datamodellen når config har outputs: geopackage.
           geopackage-output: ${{ steps.config.outputs.geopackage-output }}
@@ -553,7 +578,8 @@ jobs:
           xmi-feature-catalogue-markdown: ${{ steps.prepare.outputs.xmi-feature-catalogue-markdown }}
           xmi-feature-catalogue-uml: ${{ steps.prepare.outputs.xmi-feature-catalogue-uml }}
           xmi-feature-catalogue-png: ${{ steps.xmi-feature-png.outputs.path }}
-          updated: ${{ steps.config.outputs.updated }}
+          updated: ${{ steps.dates.outputs.updated }}
+          created: ${{ steps.dates.outputs.created }}
           # Raw-lenker til de genererte output-filene (GeoPackage/skjema) i Leveranse-tabellen.
           # Peker på default-branchen, der filene ligger etter at PR-en er merget.
           repo-raw-base: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}
