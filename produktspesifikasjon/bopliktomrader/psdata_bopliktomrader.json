@@ -80,12 +80,6 @@
         "eastBoundLongitude": "33.0",
         "southBoundLatitude": "57.0",
         "northBoundLatitude": "72.0"
-      },
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2025-12-11",
-          "endPosition": "2025-12-11"
-        }
       }
     },
     "date": {
@@ -217,9 +211,15 @@
       "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/49415185-d99f-4546-b976-18cfbf167827"
     }
   },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom"
+    }
+  ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
-    "om_produktet": 266,
+    "om_spesifikasjonen": 7,
+    "om_produktet": 264,
     "formaal": 32,
     "bruksomraade": 62,
     "omfang": 28,
@@ -231,7 +231,7 @@
     "presentasjon": 0,
     "leveranse": 27,
     "metadata": 12,
-    "tilleggsinformasjon": 97,
+    "tilleggsinformasjon": 99,
     "datamodell": 467
   },
   "specificationContact": "Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)"
