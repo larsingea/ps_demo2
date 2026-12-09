@@ -2,21 +2,7 @@
 
 **Kilde:** [SOSI UML XMI-fil](https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%c3%a5der_20260101.xml)
 
-#### Hoveddiagram Bopliktområder_20260101
-
-<a href="bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" alt="Datamodell Bopliktsområder - Hoveddiagram Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
-
-#### Kodelister
-
-<a href="bopliktsomrader_diagram_Kodelister.png" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Kodelister.png" alt="Datamodell Bopliktsområder - Kodelister" style="max-width: 100%; height: auto;" /></a>
-
-#### Realiseringer fra SOSI-del 1
-
-<a href="bopliktsomrader_diagram_Realiseringer_fra_SOSI-del_1.png" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Realiseringer_fra_SOSI-del_1.png" alt="Datamodell Bopliktsområder - Realiseringer fra SOSI-del 1" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakkerealisering Bopliktområder_20260101
-
-<a href="bopliktsomrader_diagram_Pakkerealisering_Bopliktomr_der_20260101.png" title="Klikk for stor visning"><img src="bopliktsomrader_diagram_Pakkerealisering_Bopliktomr_der_20260101.png" alt="Datamodell Bopliktsområder - Pakkerealisering Bopliktområder_20260101" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader_feature_catalogue.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
 
 #### Bopliktområde
 
