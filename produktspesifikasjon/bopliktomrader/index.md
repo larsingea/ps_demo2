@@ -1,6 +1,6 @@
 ---
 title: "Områder med nedsatt konsesjon"
-updated: "2026-11-12"
+updated: "2026-12-08"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
@@ -36,12 +36,6 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 - **Sør**: 57.0
 - **Nord**: 72.0
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2025-12-11
-  - **Til**: 2025-12-11
-
 ## Om spesifikasjonen
 Denne produktspesifikasjonen beskriver datasettet og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
@@ -56,8 +50,8 @@ Første versjon.
 | 1 | 08.12.2027 | - |
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2025-12-11<br>
-> **Endret dato:** 2025-12-11<br>
+> **Opprettet dato:** 12.11.2026<br>
+> **Endret dato:** 08.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
@@ -116,7 +110,7 @@ Datasettet kan leveres med flategeometrier eller med multiflater i henhold til b
 
 
 
-<a href="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
 
 
 
@@ -166,7 +160,7 @@ Ikke skrevet
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-11-17
+**Metadatadato**: 17.11.2026
 
 **språk**: nor
 
@@ -192,4 +186,4 @@ I tillegg til selve områder med nedsatt konsesjon inneholder datasettet informa
 
 I enkelte kommuner er forskriften formulert slik at en automatisk bekreftelse av hvorvidt en eiendom er omfattet av nedsatt konsesjonsgrense ikke er mulig. Disse områdene er gitt egenskapen "usikker = 1". I disse områdene forutsettes det en manuell verifisering av bopliktens geografiske avgrensning.
 
-
+- **Hjelp:** [https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom](https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom)

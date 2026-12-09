@@ -38,6 +38,9 @@ authoritativeDefinitions:
 - url: https://kartkatalog.geonorge.no/metadata/49415185-d99f-4546-b976-18cfbf167827
   type: businessDefinition
   description: Metadata i Kartkatalogen
+- url: https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom
+  type: businessDefinition
+  description: Hjelp
 team:
   members:
   - username: vibeke.godal@landbruksdirektoratet.no
