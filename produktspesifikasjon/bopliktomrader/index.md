@@ -1,6 +1,6 @@
 ---
 title: "Områder med nedsatt konsesjon"
-updated: "2026-12-08"
+updated: "2026-12-09"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
@@ -51,7 +51,7 @@ Første versjon.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 12.11.2026<br>
-> **Endret dato:** 08.12.2026<br>
+> **Endret dato:** 09.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
@@ -89,7 +89,7 @@ Formålet med datasettet er å ha en nasjonal oversikt og tilgang til områder m
 Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom som avgjør om denne kan omsettes konsesjonsfritt ved oppfyllelse av vilkår og innsendelse av egenerklæringsskjema, eller om det må søkes konsesjon. Datasettet kan brukes i innsynsløsninger for å informere om status for en eiendom, ved saksbehandling hos kommuner og Kartverket og ved automatiserte skjemaer for egenerklæring / konsesjonssøknad.
 
 ## Omfang
-
+Produktspesifikasjonen beskriver "sett inn nytt datasettnavn" og er et homogent produkt. På grunn av ulike tekniske årsaker beskrives imidlertid 3 ulike datamodeller som egne omfang under kapitelet "Datainnhold og struktur"
 ### Hele datasettet
 
 **Nivå**: dataset
