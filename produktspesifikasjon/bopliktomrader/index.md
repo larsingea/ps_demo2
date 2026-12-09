@@ -110,7 +110,7 @@ Datasettet kan leveres med flategeometrier eller med multiflater i henhold til b
 
 
 
-<a href="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktsomrader/bopliktsomrader_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader/bopliktsomrader_feature_catalogue.png" alt="Datamodell Bopliktsområder" style="max-width: 100%; height: auto;" /></a>
 
 
 
@@ -125,8 +125,25 @@ OGC API-et oppgir hvilke koordinatsystemer dataene kan leveres i.
 Datasettet er i 2 dimensjoner og har ingen høydereferanse
 
 
-## Datakvalitet
+## Fullstendighet
 
+Datasettet skal til en hver tid være oppdatert i henhold til vedtak etter Konsesjonsloven (Nullgrenseforskrift).
+
+## Stedfestingsnøyaktighet
+
+Denne varierer og følger både eiendomsgrenser og kommunegrenser i tillegg til digtaliserte grenser basert på kommunale vedtak. Egenskapen "harUsikkerAvgrensning" angir om bopliktområdets geometriske avgrensning er usikker og må vurderes manuelt i tråd med forskriften.
+
+## Egenskapsnøyaktighet
+
+..
+
+## Tidfestingsnøyaktighet
+
+Nøyaktighet på tidsangivelser (utelates om ikke relevant).
+
+## Logisk konsistens
+
+- Datasettet har heleid geometri
 **Nivå**: dataset
 
 **Kvalitetsmål**: SOSI produktspesifikasjon: Bopliktsområder
