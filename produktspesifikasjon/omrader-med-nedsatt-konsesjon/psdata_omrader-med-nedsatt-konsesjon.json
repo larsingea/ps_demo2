@@ -80,12 +80,6 @@
         "eastBoundLongitude": "33.0",
         "southBoundLatitude": "57.0",
         "northBoundLatitude": "72.0"
-      },
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2025-12-11",
-          "endPosition": "2025-12-11"
-        }
       }
     },
     "date": {
@@ -105,14 +99,14 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Bopliktomrader",
+        "scopeIdentification": "Bopliktomrader enkeltflater",
         "level": "dataset",
         "levelDescription": "Datamodell for innlesing av data"
       }
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Bopliktområder_multipolygon",
+        "scopeIdentification": "Bopliktområder multiflater",
         "level": "dataset",
         "levelDescription": "Datamodell for filleveranser"
       }
@@ -170,9 +164,47 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bopliktomrader-enkeltflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/bopliktomrader-enkeltflater.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
           "deliveryMediumName": "GeoPackage: bopliktomrader-innlesing",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/bopliktomrader-innlesing.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bopliktomrader-multiflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/bopliktomrader-multiflater.gpkg",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -246,9 +278,47 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: bopliktomrader-enkeltflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/schema/xsd/INPUT/bopliktomrader-enkeltflater.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
           "deliveryMediumName": "GML/XSD-skjema: bopliktomrader-innlesing",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/schema/xsd/INPUT/bopliktomrader-innlesing.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: bopliktomrader-multiflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/schema/xsd/INPUT/bopliktomrader-multiflater.xsd",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -322,9 +392,47 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: bopliktomrader-enkeltflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/schema/jsonschema/INPUT/bopliktomraderenkeltflater/bopliktomrader-enkeltflater.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
           "deliveryMediumName": "JSON Schema: bopliktomrader-innlesing",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/schema/jsonschema/INPUT/bopliktomraderinnlesing/bopliktomrader-innlesing.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: bopliktomrader-multiflater",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/schema/jsonschema/INPUT/bopliktomradermultiflater/bopliktomrader-multiflater.json",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -395,22 +503,28 @@
       "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/49415185-d99f-4546-b976-18cfbf167827"
     }
   },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom"
+    }
+  ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
-    "om_produktet": 266,
+    "om_spesifikasjonen": 7,
+    "om_produktet": 264,
     "formaal": 32,
     "bruksomraade": 62,
-    "omfang": 34,
+    "omfang": 36,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 10,
     "datafangst_og_produksjon": 0,
     "vedlikehold": 2,
     "presentasjon": 0,
-    "leveranse": 87,
+    "leveranse": 127,
     "metadata": 12,
-    "tilleggsinformasjon": 97,
-    "datamodell": 1808
+    "tilleggsinformasjon": 99,
+    "datamodell": 2755
   },
   "specificationContact": "Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)"
 }
