@@ -1,10 +1,10 @@
 Denne produktspesifikasjonen beskriver datasettet og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
-## Historikk
+### Historikk
 
 Første versjon.
 
-## Endringslogg
+### Endringslogg
 
 | Versjon | Dato | Endring |
 |---------|------|---------|
