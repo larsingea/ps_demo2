@@ -1,6 +1,6 @@
 ---
 title: "Områder med nedsatt konsesjon"
-updated: "2026-11-17"
+updated: "2026-12-11"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
@@ -36,18 +36,12 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 - **Sør**: 57.0
 - **Nord**: 72.0
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2025-12-11
-  - **Til**: 2025-12-11
-
 ## Om spesifikasjonen
 Her er det skrevet noe!
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2025-12-11<br>
-> **Endret dato:** 2025-12-11<br>
+> **Opprettet dato:** 12.11.2026<br>
+> **Endret dato:** 11.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
@@ -99,13 +93,13 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### Bopliktomrader
+### Bopliktomrader enkeltflater
 
 **Nivå**: dataset
 
 **Nivåbeskrivelse**: Datamodell for innlesing av data
 
-### Bopliktområder_multipolygon
+### Bopliktområder multiflater
 
 **Nivå**: dataset
 
@@ -115,25 +109,25 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 Hentes ikke fra Geonorge
 
 
-### Datamodell - Bopliktomrader
+### Datamodell - Bopliktomrader enkeltflater
 
 
 
-<a href="bopliktomrader/bopliktomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrader/bopliktomrader_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktomrader" style="max-width: 100%; height: auto;" /></a>
+<a href="bopliktomrader-enkeltflater/bopliktomrader-enkeltflater_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrader-enkeltflater/bopliktomrader-enkeltflater_feature_catalogue.png" alt="Datamodell Bopliktomrader enkeltflater" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Bopliktomrader" (diagram per pakke og objektkatalog)](bopliktomrader/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Bopliktomrader enkeltflater" (diagram per pakke og objektkatalog)](bopliktomrader-enkeltflater/objektkatalog.html)
 
-### Datamodell - Bopliktområder_multipolygon
-
-
-
-<a href="bopliktomrader-multipolygon/bopliktomrader-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" title="Klikk for stor visning"><img src="bopliktomrader-multipolygon/bopliktomrader-multipolygon_diagram_Hoveddiagram_Bopliktomr_der_20260101.svg" alt="Datamodell Bopliktområder_multipolygon" style="max-width: 100%; height: auto;" /></a>
+### Datamodell - Bopliktområder multiflater
 
 
 
-➡️ [Se full datamodell for omfang "Bopliktområder_multipolygon" (diagram per pakke og objektkatalog)](bopliktomrader-multipolygon/objektkatalog.html)
+<a href="bopliktomrader-multiflater/bopliktomrader-multiflater_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktomrader-multiflater/bopliktomrader-multiflater_feature_catalogue.png" alt="Datamodell Bopliktområder multiflater" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Bopliktområder multiflater" (diagram per pakke og objektkatalog)](bopliktomrader-multiflater/objektkatalog.html)
 
 ## Datakvalitet
 
@@ -161,15 +155,21 @@ Hentes ikke fra Geonorge
 | --- | --- | --- | --- | --- |
 | OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features |  | landsfiler |
 | GeoPackage: bopliktomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader/bopliktomrader.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: bopliktomrader-enkeltflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/bopliktomrader-enkeltflater.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: bopliktomrader-innlesing | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/bopliktomrader-innlesing.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: bopliktomrader-multiflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/bopliktomrader-multiflater.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: bopliktomrader-multipolygon | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multipolygon/bopliktomrader-multipolygon.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: bopliktomrader-utlevering | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-utlevering/bopliktomrader-utlevering.gpkg) | Nedlasting | GPKG |  |
 | GML/XSD-skjema: bopliktomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader/schema/xsd/INPUT/bopliktomrader.xsd) | Nedlasting | XSD |  |
+| GML/XSD-skjema: bopliktomrader-enkeltflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/schema/xsd/INPUT/bopliktomrader-enkeltflater.xsd) | Nedlasting | XSD |  |
 | GML/XSD-skjema: bopliktomrader-innlesing | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/schema/xsd/INPUT/bopliktomrader-innlesing.xsd) | Nedlasting | XSD |  |
+| GML/XSD-skjema: bopliktomrader-multiflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/schema/xsd/INPUT/bopliktomrader-multiflater.xsd) | Nedlasting | XSD |  |
 | GML/XSD-skjema: bopliktomrader-multipolygon | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multipolygon/schema/xsd/INPUT/bopliktomrader-multipolygon.xsd) | Nedlasting | XSD |  |
 | GML/XSD-skjema: bopliktomrader-utlevering | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-utlevering/schema/xsd/INPUT/bopliktomrader-utlevering.xsd) | Nedlasting | XSD |  |
 | JSON Schema: bopliktomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader/schema/jsonschema/INPUT/bopliktomrader/bopliktomrader.json) | Nedlasting | JSON Schema |  |
+| JSON Schema: bopliktomrader-enkeltflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-enkeltflater/schema/jsonschema/INPUT/bopliktomraderenkeltflater/bopliktomrader-enkeltflater.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: bopliktomrader-innlesing | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-innlesing/schema/jsonschema/INPUT/bopliktomraderinnlesing/bopliktomrader-innlesing.json) | Nedlasting | JSON Schema |  |
+| JSON Schema: bopliktomrader-multiflater | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multiflater/schema/jsonschema/INPUT/bopliktomradermultiflater/bopliktomrader-multiflater.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: bopliktomrader-multipolygon | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-multipolygon/schema/jsonschema/INPUT/bopliktomradermultipolygon/bopliktomrader-multipolygon.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: bopliktomrader-utlevering | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktomrader-utlevering/schema/jsonschema/INPUT/bopliktomraderutlevering/bopliktomrader-utlevering.json) | Nedlasting | JSON Schema |  |
 
@@ -179,7 +179,7 @@ Hentes ikke fra Geonorge
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-11-17
+**Metadatadato**: 17.11.2026
 
 **språk**: nor
 
@@ -205,4 +205,4 @@ I tillegg til selve områder med nedsatt konsesjon inneholder datasettet informa
 
 I enkelte kommuner er forskriften formulert slik at en automatisk bekreftelse av hvorvidt en eiendom er omfattet av nedsatt konsesjonsgrense ikke er mulig. Disse områdene er gitt egenskapen "usikker = 1". I disse områdene forutsettes det en manuell verifisering av bopliktens geografiske avgrensning.
 
-
+- **Hjelp:** [https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom](https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom)
