@@ -1,6 +1,6 @@
 {
   "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
-  "title": "Områder med nedsatt konsesjon",
+  "title": "Områder med nedsatt konsesjon for erverv av fast eiendom",
   "format": "text/html",
   "date": {
     "creation": "2025-12-11",
@@ -15,7 +15,7 @@
     "role": "owner"
   },
   "identificationSection": {
-    "title": "Områder med nedsatt konsesjon",
+    "title": "Områder med nedsatt konsesjon for erverv av fast eiendom",
     "abstract": "Områder med nedsatt konsesjonsgrense er fastsatt med forskrift (nullgrenseforskrift). Dette er lokale regler som medfører at det er boplikt på eiendom som det etter konsesjonsloven i utgangspunktet ikke er boplikt på. Boplikten oppfylles ved at eier eller andre er registrerer seg som bosatt på eiendommen i Folkeregisteret. Formålet med slike forskrifter er å hindre at eiendommer som bør brukes til helårsbolig blir brukt til fritidsformål. Kommuner med nullgrenseforskrift har bestemt at reglene om konsesjonsfrihet uten boplikt helt eller delvis ikke gjelder.\n\nEt område med nedsatt konsesjon kan gjelde en hel kommune, eller deler av denne, slik som angitt i datasettet.\n\nEn forskrift om nedsatt konsesjonsgrense kan innenfor bopliktområdet gjelde følgende eiendommer:\n\n- bebygd eiendom som er eller har vært i bruk som helårsbolig\n- eiendom med bebyggelse som ikke er tatt i bruk som helårsbolig herunder eiendom under oppføring regulert til boligformål\n- ubebygd tomt regulert til boligformål\n\nKommunens forskrift kan fastsettes for ett eller flere av alternativene.\n\nNullgrenseforskriften kan også sette slektskapsunntaket ut av kraft. Det betyr at nær slekt heller ikke kan overta konsesjonsfritt uten krav om boplikt.\n\nForskriftene gjelder ikke der man har en bebygd eiendom som er større enn 100 dekar eller har mer enn 35 dekar fulldyrka eller overflatedyrka jord.\n\nDatasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og automatiserte tjenester knyttet til dette.",
     "purpose": {
       "summary": "Områder med nedsatt konsesjon er hjemlet i konsesjonsloven (https://lovdata.no/dokument/NL/lov/2003-11-28-98) og er fastsatt ved kommunale forskrifter (https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom/kommuner-med-nedsatt-konsesjonsgrense-nullgrense). \n\nFormålet med datasettet er å ha en nasjonal oversikt og tilgang til områder med nedsatt konsesjonsgrense.",
@@ -111,7 +111,7 @@
     },
     "report": [
       {
-        "nameOfMeasure": "SOSI produktspesifikasjon: Bopliktsområder",
+        "nameOfMeasure": "SOSI produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom",
         "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
       }
     ]
@@ -132,7 +132,12 @@
               "value": "OGC:API-Features"
             }
           }
-        }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoJSON"
+          }
+        ]
       }
     },
     {
@@ -196,7 +201,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-11-17",
+    "metadataDate": "2026-12-11",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -225,11 +230,11 @@
     "omfang": 28,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
-    "datakvalitet": 10,
+    "datakvalitet": 18,
     "datafangst_og_produksjon": 0,
     "vedlikehold": 2,
     "presentasjon": 0,
-    "leveranse": 27,
+    "leveranse": 28,
     "metadata": 12,
     "tilleggsinformasjon": 99,
     "datamodell": 467

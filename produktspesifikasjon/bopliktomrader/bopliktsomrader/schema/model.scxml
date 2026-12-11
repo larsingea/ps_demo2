@@ -192,7 +192,7 @@ Merknad: &lt;font color="#333333"&gt;Inneholder fremtidige, gyldige og utgåtte 
    </sc:classes>
    <sc:packages>
     <sc:Package>
-     <sc:name>Bopliktområder_multipolygon_20260101</sc:name>
+     <sc:name>Bopliktområder_multiflater_20260101</sc:name>
      <sc:id>P2</sc:id>
      <sc:classes>
       <sc:Class>

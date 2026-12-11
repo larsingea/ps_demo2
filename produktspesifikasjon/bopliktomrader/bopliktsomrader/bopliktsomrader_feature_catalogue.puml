@@ -4,7 +4,7 @@
 ' default PlantUML 4096px size limit from cropping the diagram.
 scale max 4000*4000
 
-title Områder med nedsatt konsesjon - Bopliktsområder - Objekttyper
+title Områder med nedsatt konsesjon for erverv av fast eiendom - Bopliktsområder - Objekttyper
 
 skinparam backgroundColor #F5F5F5
 skinparam shadowing false
