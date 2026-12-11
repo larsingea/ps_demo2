@@ -1,10 +1,10 @@
 # Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
 apiVersion: v3.1.0
 kind: DataContract
-id: urn:odcs:omr-der-med-nedsatt-konsesjon-bopliktsomr-der:1.0.0
+id: urn:odcs:omr-der-med-nedsatt-konsesjon-for-erverv-av-fast-eiendom-bopliktsomr-der:1.0.0
 version: 1.0.0
 status: active
-name: Områder med nedsatt konsesjon - Bopliktsområder
+name: Områder med nedsatt konsesjon for erverv av fast eiendom - Bopliktsområder
 tags:
 - Bopliktsområde
 - Bopliktsområdegrense
@@ -79,7 +79,7 @@ servers:
 - server: ogc-api-features
   type: api
   location: https://inndelinger.api.kartverket.no/v1
-  description: OGC API-Features
+  description: OGC API-Features - GeoJSON
 schema:
 - name: Bopliktområde
   physicalName: bopliktomr_de

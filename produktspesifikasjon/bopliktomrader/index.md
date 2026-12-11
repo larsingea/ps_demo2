@@ -1,11 +1,11 @@
 ---
-title: "Områder med nedsatt konsesjon"
-updated: "2026-12-09"
+title: "Områder med nedsatt konsesjon for erverv av fast eiendom"
+updated: "2026-12-11"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
 
-# Produktspesifikasjon: Områder med nedsatt konsesjon
+# Produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 *Områder med nedsatt konsesjonsgrense er fastsatt med forskrift (nullgrenseforskrift). Dette er lokale regler som medfører at det er boplikt på eiendom som det etter konsesjonsloven i utgangspunktet ikke er boplikt på. Boplikten oppfylles ved at eier eller andre er registrerer seg som bosatt på eiendommen i Folkeregisteret. Formålet med slike forskrifter er å hindre at eiendommer som bør brukes til helårsbolig blir brukt til fritidsformål. Kommuner med nullgrenseforskrift har bestemt at reglene om konsesjonsfrihet uten boplikt helt eller delvis ikke gjelder.
 
@@ -39,11 +39,11 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 ## Om spesifikasjonen
 Denne produktspesifikasjonen beskriver datasettet og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
-## Historikk
+### Historikk
 
 Første versjon.
 
-## Endringslogg
+### Endringslogg
 
 | Versjon | Dato | Endring |
 |---------|------|---------|
@@ -51,14 +51,14 @@ Første versjon.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 12.11.2026<br>
-> **Endret dato:** 09.12.2026<br>
+> **Endret dato:** 11.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
 ## Termer og definisjoner
 Ikke skrevet
 
-## Om produktet Områder med nedsatt konsesjon
+## Om produktet Områder med nedsatt konsesjon for erverv av fast eiendom
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -125,28 +125,31 @@ OGC API-et oppgir hvilke koordinatsystemer dataene kan leveres i.
 Datasettet er i 2 dimensjoner og har ingen høydereferanse
 
 
-## Fullstendighet
+## Datakvalitet
+### Fullstendighet
 
 Datasettet skal til en hver tid være oppdatert i henhold til vedtak etter Konsesjonsloven (Nullgrenseforskrift).
 
-## Stedfestingsnøyaktighet
+### Stedfestingsnøyaktighet
 
 Denne varierer og følger både eiendomsgrenser og kommunegrenser i tillegg til digtaliserte grenser basert på kommunale vedtak. Egenskapen "harUsikkerAvgrensning" angir om bopliktområdets geometriske avgrensning er usikker og må vurderes manuelt i tråd med forskriften.
 
-## Egenskapsnøyaktighet
+### Egenskapsnøyaktighet
 
 ..
 
-## Tidfestingsnøyaktighet
+### Tidfestingsnøyaktighet
 
 Nøyaktighet på tidsangivelser (utelates om ikke relevant).
 
-## Logisk konsistens
+### Logisk konsistens
 
 - Datasettet har heleid geometri
+
+### Kvalitet
 **Nivå**: dataset
 
-**Kvalitetsmål**: SOSI produktspesifikasjon: Bopliktsområder
+**Kvalitetsmål**: SOSI produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 - **Beskrivende resultat**: Dataene er ikke vurdert iht produktspesifikasjonen
 
@@ -166,7 +169,7 @@ Ikke skrevet
 
 | Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
 | --- | --- | --- | --- | --- |
-| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features |  | landsfiler |
+| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features | GeoJSON | landsfiler |
 | GeoPackage: bopliktsomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/bopliktomrader/bopliktsomrader/bopliktsomrader.gpkg) | Nedlasting | GPKG |  |
 | GML/XSD-skjema: bopliktsomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/bopliktomrader/bopliktsomrader/schema/xsd/INPUT/bopliktsomrader.xsd) | Nedlasting | XSD |  |
 | JSON Schema: bopliktsomrader | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo2/main/produktspesifikasjon/bopliktomrader/bopliktsomrader/schema/jsonschema/INPUT/bopliktsomrader/bopliktsomrader.json) | Nedlasting | JSON Schema |  |
@@ -177,7 +180,7 @@ Ikke skrevet
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 17.11.2026
+**Metadatadato**: 11.12.2026
 
 **språk**: nor
 
