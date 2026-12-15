@@ -1,6 +1,6 @@
 ---
 title: "Områder med nedsatt konsesjon for erverv av fast eiendom"
-updated: "2026-12-11"
+updated: "2026-12-15"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
@@ -51,7 +51,7 @@ Første versjon.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 12.11.2026<br>
-> **Endret dato:** 11.12.2026<br>
+> **Endret dato:** 15.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
